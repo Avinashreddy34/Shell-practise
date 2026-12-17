@@ -1,5 +1,12 @@
 #!/bin/bash
 
-read -p "Enter your server name: " server
+read -p "enter name: " name
+read -p "enter age: " age
+read -p "enter city" city
+read -p "enter country" country
 
-echo "Server name is: $server"
+echo "name is : $name"
+echo "age is : $age"
+echo "city is : $city"
+echo "country is : $country"
+
