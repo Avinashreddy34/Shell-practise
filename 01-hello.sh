@@ -1,7 +1,7 @@
 
 #!/bin/bash
 
-echo "===== LINUX SYSTEM DISCOVERY ====="
+echo "===== LINUX SYSTEM DISCOVERY uday ====="
 
 echo "Current User:"
 whoami
@@ -21,5 +21,3 @@ uptime
 echo "Memory:"
 free -h
 
-echo "Disk:"
-df -ah
