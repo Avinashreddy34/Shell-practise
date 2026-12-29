@@ -1,7 +1,7 @@
 
 #!/bin/bash
 
-echo "===== LINUX SYSTEM DISCOVERY uday sabbarish  ====="
+echo "===== LINUX SYSTEM DISCOVERY uday sabbarish avi ====="
 
 echo "Current User:"
 whoami
