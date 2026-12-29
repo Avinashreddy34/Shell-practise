@@ -22,4 +22,4 @@ echo "Memory:"
 free -h
 
 echo "Disk:"
-df -h
+df -ah
