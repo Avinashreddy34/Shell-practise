@@ -1,20 +1,25 @@
 
 #!/bin/bash
 
-echo "================================"
-echo "WELCOME TO DEVOPS TRAINING"
-echo "================================"
-
-echo "My first Shell Script"
+echo "===== LINUX SYSTEM DISCOVERY ====="
 
 echo "Current User:"
 whoami
 
-echo "Current Date:"
-date
-
-echo "Server Hostname:"
+echo "Hostname:"
 hostname
 
-echo "Server Uptime:"
+echo "Current Directory:"
+pwd
+
+echo "Operating System:"
+cat /etc/os-release
+
+echo "System Uptime:"
 uptime
+
+echo "Memory:"
+free -h
+
+echo "Disk:"
+df -h
