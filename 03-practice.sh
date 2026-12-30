@@ -1,6 +1,6 @@
 #!/bin/bash
 
-disk_space=95
+disk_space=78
 
 if [ $disk_space -gt 90 ]
 then
