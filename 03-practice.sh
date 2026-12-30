@@ -1,9 +1,8 @@
 #!/bin/bash
 
-read -p "Enter your server name: " server
+age=25
 
-echo "Server name is : $server"
-
-read -p "Enter server Ip address: " ip
-
-echo "Server Ip address is : $ip"
+if [ $age -gt 18 ]
+then
+    echo "You are eligible"
+fi
