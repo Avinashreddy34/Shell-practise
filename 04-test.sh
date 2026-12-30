@@ -1,12 +1,13 @@
 #!/bin/bash
 
-read -p "enter name: " name
-read -p "enter age: " age
-read -p "enter city" city
-read -p "enter country" country
+read -p "enter server name: " -a server_name
+read -p "enter server ip: " -a server_ip
+read -p "enter server os: " -a server_os
 
-echo "name is : $name"
-echo "age is : $age"
-echo "city is : $city"
-echo "country is : $country"
+echo "server name is : ${server_name[@]}"
+echo "server ip is : ${server_ip[@]}"
+echo "server os is : ${server_os[@]}"
+
+
+
 
