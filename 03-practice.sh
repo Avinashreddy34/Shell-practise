@@ -1,8 +1,10 @@
 #!/bin/bash
 
-age=25
+disk_space=95
 
-if [ $age -gt 18 ]
+if [ $disk_space -gt 90 ]
 then
-    echo "You are eligible"
+    echo "Disk space is critical. Please take action."
+    else
+    echo "Disk space is within safe limits."
 fi
