@@ -1,6 +1,6 @@
 #!/bin/bash
 
-read -p "enter server names:, " -a server_name
+read -p "enter server names: " -a server_name
 
 
 echo "server name is : ${server_name[$0]}"
